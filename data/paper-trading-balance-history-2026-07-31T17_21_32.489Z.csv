@@ -1,0 +1,61 @@
+Time,Balance before,Balance after,Realized PnL (value),Realized PnL (currency),Action
+2026-07-31 14:39:37,94927.92979552496,95120.91263936495,192.98284383998543,USD,"Close long position for symbol OANDA:AUDCAD at price 0.98354 for 281782 units. Position AVG Price was 0.982578, currency: CAD, rate: 0.712000, point value: 1.000000"
+2026-07-31 14:39:37,95120.91263936495,94923.5862051496,-197.32643421535613,USD,"Commission for: Close long position for symbol OANDA:AUDCAD at price 0.98354 for 281782 units. Position AVG Price was 0.982578, currency: CAD, rate: 0.712000, point value: 1.000000"
+2026-07-31 06:47:30,94548.41216698493,95297.19116698497,748.7790000000386,USD,"Close long position for symbol OANDA:GBPUSD at price 1.34401 for 274746 units. Position AVG Price was 1.341285, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-31 06:47:30,95297.19116698497,94927.92979552496,-369.2613714600011,USD,"Commission for: Close long position for symbol OANDA:GBPUSD at price 1.34401 for 274746 units. Position AVG Price was 1.341285, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-31 05:08:38,94798.41184929652,94548.41216698493,-249.99968231159437,USD,Commission for: Enter position for symbol OANDA:CADJPY at price 114.608 for 350417 units
+2026-07-31 05:05:53,94998.42084929653,94798.41184929652,-200.00900000000547,USD,Commission for: Enter position for symbol OANDA:USDCHF at price 0.80687 for 200009 units
+2026-07-31 05:03:09,95098.42073910487,94998.42084929653,-99.99988980834314,USD,Commission for: Enter position for symbol OANDA:AUDCAD at price 0.98489 for 142424 units
+2026-07-31 05:02:14,95148.43873910487,95098.42073910487,-50.01799999999639,USD,Commission for: Enter position for symbol OANDA:USDJPY at price 160.591 for 50018 units
+2026-07-31 05:01:42,95198.47173910486,95148.43873910487,-50.03299999999581,USD,Commission for: Enter position for symbol OANDA:USDCAD at price 1.40183 for 50033 units
+2026-07-31 02:55:16,95117.92372187886,95217.90490587887,99.98118400000385,USD,"Close long position for symbol COINBASE:BTCUSD at price 64412.22 for 0.3017 units. Position AVG Price was 64080.827279, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-31 02:55:16,95217.90490587887,95198.47173910486,-19.43316677400435,USD,"Commission for: Close long position for symbol COINBASE:BTCUSD at price 64412.22 for 0.3017 units. Position AVG Price was 64080.827279, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-30 22:04:56,94548.7003683988,95650.82701839886,1102.1266500000638,USD,"Close long position for symbol OANDA:NZDUSD at price 0.58559 for 910028 units. Position AVG Price was 0.584379, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-30 22:04:56,95650.82701839886,95117.92372187886,-532.9032965200022,USD,"Commission for: Close long position for symbol OANDA:NZDUSD at price 0.58559 for 910028 units. Position AVG Price was 0.584379, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-30 18:46:40,94648.6980742288,94548.7003683988,-99.99770582999918,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.34697 for 74239 units
+2026-07-30 18:45:27,94658.6954195988,94648.6980742288,-9.997345369993127,USD,Commission for: Enter position for symbol COINBASE:BTCUSD at price 64875.70 for 0.1541 units
+2026-07-30 18:44:59,94758.6954193788,94658.6954195988,-99.99999978000415,USD,Commission for: Enter position for symbol OANDA:NZDUSD at price 0.58809 for 170042 units
+2026-07-30 18:44:44,94808.6967059988,94758.6954193788,-50.0012866199977,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.34709 for 37118 units
+2026-07-30 17:03:37,94843.69401405528,94808.6967059988,-34.997308056481415,USD,Commission for: Enter position for symbol OANDA:AUDJPY at price 112.024 for 49826 units
+2026-07-30 17:03:18,94858.69296127457,94843.69401405528,-14.998947219297406,USD,Commission for: Enter position for symbol OANDA:AUDJPY at price 112.030 for 21353 units
+2026-07-30 17:02:26,94908.69296481457,94858.69296127457,-50.00000354000076,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.34633 for 37138 units
+2026-07-30 17:01:39,94958.6929279476,94908.69296481457,-49.99996313302836,USD,Commission for: Enter position for symbol OANDA:AUDCAD at price 0.98333 for 71325 units
+2026-07-30 14:37:47,95101.27313031744,94958.6929279476,-142.5802023698343,USD,Commission for: Enter position for symbol OANDA:AUDJPY at price 112.923 for 205808 units
+2026-07-30 08:19:02,94745.80388011748,95962.86967011743,1217.0657899999496,USD,"Close long position for symbol OANDA:EURUSD at price 1.14410 for 753078 units. Position AVG Price was 1.142484, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-30 08:19:02,95962.86967011743,95101.27313031744,-861.5965397999971,USD,"Commission for: Close long position for symbol OANDA:EURUSD at price 1.14410 for 753078 units. Position AVG Price was 1.142484, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-30 05:05:24,94793.08032034714,94745.80388011748,-47.276440229659784,USD,Commission for: Enter position for symbol OANDA:AUDCAD at price 0.97695 for 68033 units
+2026-07-30 04:59:27,94840.39932034715,94793.08032034714,-47.31900000000314,USD,Commission for: Enter position for symbol OANDA:USDCAD at price 1.40537 for 47319 units
+2026-07-30 04:58:37,94982.63549794715,94840.39932034715,-142.23617760000343,USD,Commission for: Enter position for symbol OANDA:NZDUSD at price 0.58080 for 244897 units
+2026-07-30 04:57:31,95460.21760498715,94982.63549794715,-477.58210703999794,USD,Commission for: Enter position for symbol OANDA:EURUSD at price 1.14516 for 417044 units
+2026-07-29 15:52:19,97762.66918486374,96170.43269343775,-1592.236491425996,USD,"Close long position for symbol OANDA:AUDCAD at price 0.97676 for 1024536 units. Position AVG Price was 0.978950, currency: CAD, rate: 0.709700, point value: 1.000000"
+2026-07-29 15:52:19,96170.43269343775,95460.21760498715,-710.2150884505972,USD,"Commission for: Close long position for symbol OANDA:AUDCAD at price 0.97676 for 1024536 units. Position AVG Price was 0.978950, currency: CAD, rate: 0.709700, point value: 1.000000"
+2026-07-29 05:36:51,98236.70413147812,97762.66918486374,-474.0349466143816,USD,Commission for: Enter position for symbol OANDA:AUDCAD at price 0.97913 for 682655 units
+2026-07-29 05:23:52,98473.97502514679,98236.70413147812,-237.27089366866858,USD,Commission for: Enter position for symbol OANDA:AUDCAD at price 0.97859 for 341881 units
+2026-07-29 05:23:04,98521.47000547679,98473.97502514679,-47.494980329996906,USD,Commission for: Enter position for symbol OANDA:NZDUSD at price 0.57841 for 82113 units
+2026-07-29 05:22:18,98616.55621062679,98521.47000547679,-95.08620515000075,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.32997 for 71495 units
+2026-07-29 05:14:39,98596.86023442206,98664.3262106268,67.46597620473767,USD,"Close short position for symbol OANDA:USDJPY at price 163.562 for 47770 units. Position AVG Price was 163.793000, currency: JPY, rate: 0.006114, point value: 1.000000"
+2026-07-29 05:14:39,98664.3262106268,98616.55621062679,-47.770000000004075,USD,"Commission for: Close short position for symbol OANDA:USDJPY at price 163.562 for 47770 units. Position AVG Price was 163.793000, currency: JPY, rate: 0.006114, point value: 1.000000"
+2026-07-28 14:39:47,98645.73514177305,98601.48605577306,-44.24908599999617,USD,"Close long position for symbol COINBASE:ETHUSD at price 1858.73 for 2.4887 units. Position AVG Price was 1876.510000, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-28 14:39:47,98601.48605577306,98596.86023442206,-4.625821351000923,USD,"Commission for: Close long position for symbol COINBASE:ETHUSD at price 1858.73 for 2.4887 units. Position AVG Price was 1876.510000, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-28 05:32:36,98650.40521221005,98645.73514177305,-4.670070437001414,USD,Commission for: Enter position for symbol COINBASE:ETHUSD at price 1876.51 for 2.4887 units
+2026-07-28 05:13:44,98659.74105243005,98650.40521221005,-9.335840219995589,USD,Commission for: Enter position for symbol COINBASE:BTCUSD at price 63250.95 for 0.1476 units
+2026-07-27 05:16:23,98804.15103672005,98659.74105243005,-144.4099842900032,USD,Commission for: Enter position for symbol OANDA:EURUSD at price 1.14049 for 126621 units
+2026-07-24 12:32:41,99331.21865604992,99599.97503672005,268.75638067012187,USD,"Close long position for symbol OANDA:USDCAD at price 1.40845 for 795824 units. Position AVG Price was 1.407974, currency: CAD, rate: 0.710000, point value: 1.000000"
+2026-07-24 12:32:41,99599.97503672005,98804.15103672005,-795.8239999999932,USD,"Commission for: Close long position for symbol OANDA:USDCAD at price 1.40845 for 795824 units. Position AVG Price was 1.407974, currency: CAD, rate: 0.710000, point value: 1.000000"
+2026-07-24 05:03:02,99569.60603872992,99331.21865604992,-238.38738267999724,USD,Commission for: Enter position for symbol OANDA:EURUSD at price 1.13836 for 209413 units
+2026-07-23 15:20:25,99569.60628952993,99569.60703872993,0.0007492000004276633,USD,"Close long position for symbol OANDA:USDCAD at price 1.40903 for 1 units. Position AVG Price was 1.407974, currency: CAD, rate: 0.709708, point value: 1.000000"
+2026-07-23 15:20:25,99569.60703872993,99569.60603872992,-0.0010000000038417056,USD,"Commission for: Close long position for symbol OANDA:USDCAD at price 1.40903 for 1 units. Position AVG Price was 1.407974, currency: CAD, rate: 0.709708, point value: 1.000000"
+2026-07-23 14:24:13,99617.37628952993,99569.60628952993,-47.770000000004075,USD,Commission for: Enter position for symbol OANDA:USDJPY at price 163.793 for 47770 units
+2026-07-23 04:58:53,99665.80426419993,99617.37628952993,-48.427974670004915,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.33901 for 36167 units
+2026-07-23 04:56:00,98219.64301894004,100214.27226419993,1994.6292452598864,USD,"Close long position for symbol OANDA:USDCHF at price 0.81326 for 548468 units. Position AVG Price was 0.810302, currency: CHF, rate: 1.229619, point value: 1.000000"
+2026-07-23 04:56:00,100214.27226419993,99665.80426419993,-548.4679999999935,USD,"Commission for: Close long position for symbol OANDA:USDCHF at price 0.81326 for 548468 units. Position AVG Price was 0.810302, currency: CHF, rate: 1.229619, point value: 1.000000"
+2026-07-21 10:51:03,98461.71303110004,98219.64301894004,-242.0700121599948,USD,Commission for: Enter position for symbol OANDA:NZDUSD at price 0.58616 for 412976 units
+2026-07-21 05:01:00,98957.50803110003,98461.71303110004,-495.79499999999825,USD,Commission for: Enter position for symbol OANDA:USDCAD at price 1.40801 for 495795 units
+2026-07-21 05:00:21,99455.97003110003,98957.50803110003,-498.46199999999953,USD,Commission for: Enter position for symbol OANDA:USDCHF at price 0.81073 for 498462 units
+2026-07-17 16:43:18,99480.96944775003,99455.97003110003,-24.99941664999642,USD,Commission for: Enter position for symbol OANDA:GBPUSD at price 1.34485 for 18589 units
+2026-07-16 05:13:31,99530.97544775002,99480.96944775003,-50.005999999993946,USD,Commission for: Enter position for symbol OANDA:USDCHF at price 0.80604 for 50006 units
+2026-07-15 13:05:22,99781.30426475003,99530.97544775002,-250.32881700000144,USD,"Commission for: Close long position for symbol OANDA:EURUSD at price 1.14084 for 219425 units. Position AVG Price was 1.139330, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-15 13:05:22,99449.97251475,99781.30426475003,331.33175000002666,USD,"Close long position for symbol OANDA:EURUSD at price 1.14084 for 219425 units. Position AVG Price was 1.139330, currency: USD, rate: 1.000000, point value: 1.000000"
+2026-07-15 11:43:55,99699.97651475,99449.97251475,-250.00400000000081,USD,Commission for: Enter position for symbol OANDA:USDCAD at price 1.40684 for 250004 units
+2026-07-14 05:14:25,99750.00251475,99699.97651475,-50.02599999999802,USD,Commission for: Enter position for symbol OANDA:USDCAD at price 1.41329 for 50026 units
+2026-07-14 05:13:51,100000,99750.00251475,-249.99748525000177,USD,Commission for: Enter position for symbol OANDA:EURUSD at price 1.13933 for 219425 units
