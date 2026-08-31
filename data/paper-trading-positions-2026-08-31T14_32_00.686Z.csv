@@ -1,0 +1,2 @@
+Symbol,Side,Quantity,Avg fill price,Take profit,Stop loss,Last price,Unrealized PnL (value),Unrealized PnL (currency),Unrealized PnL %,Trade value,Market value,Leverage,Margin,Expiration date
+OANDA:USDCAD,Long,547678,1.3962983866067287,,,1.38695,-3691.4854032228714,USD,−0.67%,"547,678.00 USD","543,986.51 USD",50x,"10,879.73 USD",
