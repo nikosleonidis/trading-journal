@@ -1,0 +1,51 @@
+Time,Text
+2026-11-25 03:02:40,Order 3836629233 successfully cancelled
+2026-11-25 03:02:40,Modify position for symbol OANDA:AUDJPY
+2026-11-21 09:07:50,Order 3837539568 for symbol BINANCE:BTCUSDT has been executed at price 60533.66 for 0.0193 units
+2026-11-21 09:07:50,Call to place market order to buy 0.0193 units of symbol BINANCE:BTCUSDT 
+2026-11-21 00:03:49,Order 3836629233 successfully placed
+2026-11-21 00:03:49,Modify position for symbol OANDA:AUDJPY with TP 114.810
+2026-11-16 23:15:17,Order 3814555948 for symbol BINANCE:BTCUSDT has been executed at price 64963.49 for 0.0194 units
+2026-11-16 23:15:17,Call to place market order to buy 0.0194 units of symbol BINANCE:BTCUSDT 
+2026-11-16 10:52:24,Order 3811953168 for symbol NASDAQ:NVDA has been executed at price 159.46 for 1.25 units
+2026-11-16 10:52:24,Call to place market order to buy 1.25 units of symbol NASDAQ:NVDA 
+2026-11-15 08:41:03,Order 3807032041 for symbol BINANCE:BTCUSDT has been executed at price 65414.01 for 0.0194 units
+2026-11-15 08:41:03,Call to place market order to buy 0.0194 units of symbol BINANCE:BTCUSDT 
+2026-11-10 23:52:50,Order 3786155222 rejected; reason: night_session
+2026-11-10 23:52:50,Call to place market order to buy 5.92 units of symbol NASDAQ:NVDA 
+2026-11-06 08:13:54,Order 3769508845 for symbol BINANCE:BTCUSDT has been executed at price 75890.01 for 0.0194 units
+2026-11-06 08:13:54,Order 3769508845 successfully placed
+2026-11-06 08:13:54,Call to place market order to buy 0.0194 units of symbol BINANCE:BTCUSDT 
+2026-11-04 04:45:00,Order 3752492072 for symbol OANDA:GBPJPY has been executed at price 213.620 for 886396 units
+2026-11-03 11:48:45,Order 3752492072 modification confirmed
+2026-11-03 11:48:44,Modify position for symbol OANDA:GBPJPY with TP 213.617
+2026-11-03 02:46:28,Order 3752493045 successfully cancelled
+2026-11-03 02:46:28,Modify position for symbol OANDA:GBPJPY with TP 212.951
+2026-11-03 02:46:13,Order 3752493045 successfully placed
+2026-11-03 02:46:12,Modify position for symbol OANDA:GBPJPY with SL 211.541 and TP 212.951
+2026-11-03 02:45:55,Order 3752492072 successfully placed
+2026-11-03 02:45:55,Modify position for symbol OANDA:GBPJPY with TP 212.951
+2026-11-01 23:31:38,Order 3746878516 for symbol OANDA:GBPJPY has been executed at price 211.508 for 39201 units
+2026-11-01 23:31:38,Order 3746878516 successfully placed
+2026-11-01 23:31:38,Call to place market order to buy 39201 units of symbol OANDA:GBPJPY 
+2026-10-29 07:42:38,Order 3734074071 for symbol OANDA:GBPJPY has been executed at price 210.602 for 39203 units
+2026-10-29 07:42:38,Order 3734074071 successfully placed
+2026-10-29 07:42:38,Call to place market order to buy 39203 units of symbol OANDA:GBPJPY 
+2026-10-29 07:42:09,Order 3734072220 for symbol OANDA:AUDJPY has been executed at price 111.173 for 76428 units
+2026-10-29 07:42:09,Order 3734072220 successfully placed
+2026-10-29 07:42:09,Call to place market order to buy 76428 units of symbol OANDA:AUDJPY 
+2026-10-24 12:42:04,Order 3714498863 for symbol BINANCE:BTCUSDT has been executed at price 79823.64 for 0.0046 units
+2026-10-24 12:42:04,Order 3714498863 successfully placed
+2026-10-24 12:42:03,Call to place market order to buy 0.0046 units of symbol BINANCE:BTCUSDT 
+2026-10-24 11:07:40,Order 3714259637 for symbol BINANCE:BTCUSDT has been executed at price 79928.73 for 0.0047 units
+2026-10-24 11:07:40,Order 3714259637 successfully placed
+2026-10-24 11:07:39,Call to place market order to buy 0.0047 units of symbol BINANCE:BTCUSDT 
+2026-10-22 03:14:06,Order 3704396181 for symbol OANDA:NZDUSD has been executed at price 0.56956 for 307763 units
+2026-10-22 03:14:06,Order 3704396181 successfully placed
+2026-10-22 03:14:04,Call to place market order to buy 307763 units of symbol OANDA:NZDUSD 
+2026-10-22 03:06:51,Order 3704371265 for symbol OANDA:NZDUSD has been executed at price 0.56974 for 132190 units
+2026-10-22 03:06:51,Order 3704371265 successfully placed
+2026-10-22 03:06:50,Call to place market order to buy 132190 units of symbol OANDA:NZDUSD 
+2026-10-22 03:06:24,Order 3704369963 for symbol OANDA:CADJPY has been executed at price 112.060 for 775992 units
+2026-10-22 03:06:24,Order 3704369963 successfully placed
+2026-10-22 03:06:22,Call to place market order to sell 775992 units of symbol OANDA:CADJPY 
